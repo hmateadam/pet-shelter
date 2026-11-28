@@ -1,0 +1,16 @@
+# Maven build kimenet
+target/
+*.jar
+
+# IDE metaadatok
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Helyi adatfájlok és rendszerfájlok
+pets.txt
+*.log
+.DS_Store
